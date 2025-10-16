@@ -39,7 +39,7 @@ namespace rejestrator
             MessageBox.Show("Imiê: " + nameTextBox.Text + "\n" +
         "Nazwisko: " + lastnameTextBox.Text + "\n" +
         "Email: " + emailTextBox.Text + "\n" +
-        "P³eæ: " + (maleRadioButton.Checked ? "Mê¿czyzna" : "Kobieta"));
+        "P³eæ: " + (maleRadioButton.Checked ? "Mê¿czyzna" : "Kobieta") + "\nAkceptacja regulaminu: TAK");
         }
 
         private void emailTextBox_TextChanged(object sender, EventArgs e)

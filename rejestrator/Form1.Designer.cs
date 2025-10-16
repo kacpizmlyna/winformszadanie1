@@ -83,7 +83,6 @@
             femaleRadioButton.Name = "femaleRadioButton";
             femaleRadioButton.Size = new Size(65, 19);
             femaleRadioButton.TabIndex = 5;
-            femaleRadioButton.TabStop = true;
             femaleRadioButton.Text = "Kobieta";
             femaleRadioButton.UseVisualStyleBackColor = true;
             femaleRadioButton.CheckedChanged += radioButton2_CheckedChanged;
@@ -91,6 +90,7 @@
             // maleRadioButton
             // 
             maleRadioButton.AutoSize = true;
+            maleRadioButton.Checked = true;
             maleRadioButton.Location = new Point(6, 31);
             maleRadioButton.Name = "maleRadioButton";
             maleRadioButton.Size = new Size(92, 19);
